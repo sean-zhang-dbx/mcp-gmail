@@ -1,0 +1,10 @@
+command: ["uv", "run", "gmail-mcp-server"]
+
+# Set these env vars when deploying to Databricks Apps:
+# env:
+#   - name: GOOGLE_CLIENT_ID
+#     value: "<your-client-id>"
+#   - name: GOOGLE_CLIENT_SECRET
+#     value: "<your-client-secret>"
+#   - name: GOOGLE_REFRESH_TOKEN
+#     value: "<your-refresh-token>"
